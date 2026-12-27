@@ -42,7 +42,7 @@ tss/
 │   ├── globals.css
 │   ├── layout.tsx
 │   └── page.tsx      # 메인 (히어로 + 제품 카드 플레이스홀더)
-├── components/       # 공통 컴포넌트 (추가 예정)
+├── components/       # 공통 컴포넌트
 ├── next.config.ts    # output: 'export' 로 SSG
 ├── tailwind.config.ts
 └── package.json
